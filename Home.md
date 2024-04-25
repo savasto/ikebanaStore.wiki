@@ -1,4 +1,4 @@
-Welcome to the ikebanaStore wiki!
+# Welcome to the ikebanaStore wiki!
 
 The IkebanaStore is a web site built using Thypeleaf as a Front-end and JAVA Spring Boot as a Back-end, designed as a simple e-commerce flower shop. This web-site allows clients to perform various operations, such as retrieving details about plants and flowers, login and making shopping-cart, ordering and more. This web-site will be extended to include additional features, such as order management, customer accounts, and more, to create a comprehensive flower shop solution.
 
