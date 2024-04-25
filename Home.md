@@ -16,6 +16,7 @@ The feature of a site will be a possibility to pre-view a bouquet composition of
 - Product filtering
 - Cart management
 - Input data validation
+- Pre-view a bouquet composition of added to cart flowers and plants with text-to-image generative AI.
 
 ## **Technologies used**
 
