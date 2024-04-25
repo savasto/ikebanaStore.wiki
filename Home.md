@@ -17,7 +17,7 @@ The feature of a site will be a possibility to pre-view a bouquet composition of
 - Cart management
 - Input data validation
 
-## **TECHNOLOGIES USED**
+## **Technologies used**
 
 1. Spring Boot (for REST API) for application configuration (Backend)
 2. Thymeleaf (server-side Frontend)
