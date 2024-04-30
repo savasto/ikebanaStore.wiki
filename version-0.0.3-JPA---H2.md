@@ -22,3 +22,7 @@ to pin down the database name by setting a couple of properties in : application
 
 ![2ApplicationPropertiesDBName](https://github.com/savasto/ikebanaStore/assets/95971050/4e15a7ce-67c8-4a8a-a664-c1fcdd56d615)
 
+By setting the property to , we’re telling spring.datasource.generate-unique-name false
+Spring to not generate a unique random value for the database name. Instead, it should use the
+value set to the property. In this case, the database name will be spring.datasource.name
+"ikebanacloud". Consequently, the database URL will be "jdbc:h2:mem:ikebanacloud".
