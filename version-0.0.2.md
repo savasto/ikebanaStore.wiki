@@ -36,6 +36,11 @@ algorithm check ( ). This prevents user mistakes and https://en.wikipedia.org/wi
 deliberately bad data but doesn’t guarantee that the credit card number is actually assigned to an
 account or that the account can be used for charging.
 
+ there’s no ready-made annotation for validating the MM/YY format of the
+ccExpiration @Pattern property. We have applied the annotation, providing it with a regular
+expression that ensures that the property value adheres to the desired format. for check out the many online regular
+expression guides https://www.regular-expressions.info/
+
 ![BouquetValidation](https://github.com/savasto/ikebanaStore/assets/95971050/149317b9-938c-4bf3-b5db-d0d3b428bbff)
 
 ![BouquetOrderValidation](https://github.com/savasto/ikebanaStore/assets/95971050/2dedcaf2-7aea-4af0-ae2f-9c1117cfabcf)
