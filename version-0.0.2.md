@@ -1,1 +1,37 @@
 version 0.0.2
+
+Validation
+
+The Validation API offers several annotations that can be placed on properties of domain objects
+to declare validation rules. Hibernate’s implementation of the Validation API adds even more
+validation annotations. Both can be added to a project by adding the Spring Validation starter to
+the build. The "Validation" checkbox in the Spring Boot Starters wizard will get the job done,
+but if you prefer manually editing your build, the following entry in the Maven pom.xml file will
+do the trick:
+2.3 Validating form input
+
+<dependency>
+<groupId>org.springframework.boot</groupId>
+<artifactId>spring-boot-starter-validation</artifactId>
+</dependency>
+
+To apply validation in Spring MVC, you need to:
+1. Add the Spring Validation starter to the build (pom.xml).
+2. Declare validation rules on the class that is to be validated: specifically, the Bouquet class.
+3. Specify that validation should be performed in the controller methods that require
+validation: specifically, the ’s method and DesignBouquetController processBouquet()
+OrderController processOrder() ’s method.
+4. Modify the form views to display validation errors.
+
+
+***
+1. ![validationPom](https://github.com/savasto/ikebanaStore/assets/95971050/60b6e3e4-0f7b-42c3-ab4b-d94ad3159a40)
+
+***
+2. 
+
+![BouquetValidation](https://github.com/savasto/ikebanaStore/assets/95971050/149317b9-938c-4bf3-b5db-d0d3b428bbff)
+
+![BouquetOrderValidation](https://github.com/savasto/ikebanaStore/assets/95971050/2dedcaf2-7aea-4af0-ae2f-9c1117cfabcf)
+
+
