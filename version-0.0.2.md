@@ -30,6 +30,12 @@ OrderController processOrder() ’s method.
 ***
 2. 
 
+As you can see, the property is annotated with . This annotation ccNumber @CreditCardNumber
+declares that the property’s value must be a valid credit card number that passes the Luhn
+algorithm check ( ). This prevents user mistakes and https://en.wikipedia.org/wiki/Luhn_algorithm
+deliberately bad data but doesn’t guarantee that the credit card number is actually assigned to an
+account or that the account can be used for charging.
+
 ![BouquetValidation](https://github.com/savasto/ikebanaStore/assets/95971050/149317b9-938c-4bf3-b5db-d0d3b428bbff)
 
 ![BouquetOrderValidation](https://github.com/savasto/ikebanaStore/assets/95971050/2dedcaf2-7aea-4af0-ae2f-9c1117cfabcf)
