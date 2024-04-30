@@ -41,6 +41,12 @@ ccExpiration @Pattern property. We have applied the annotation, providing it wit
 expression that ensures that the property value adheres to the desired format. for check out the many online regular
 expression guides https://www.regular-expressions.info/
 
+Finally, the property is annotated with to ensure that the value contains exactly ccCVV @Digits
+three numeric digits.
+All of the validation annotations include a attribute that defines the message you’ll message
+display to the user if the information they enter doesn’t meet the requirements of the declared
+validation rules.
+
 ![BouquetValidation](https://github.com/savasto/ikebanaStore/assets/95971050/149317b9-938c-4bf3-b5db-d0d3b428bbff)
 
 ![BouquetOrderValidation](https://github.com/savasto/ikebanaStore/assets/95971050/2dedcaf2-7aea-4af0-ae2f-9c1117cfabcf)
