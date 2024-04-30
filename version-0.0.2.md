@@ -64,4 +64,18 @@ user a chance to correct their mistakes.
 
 
 
+***
 
+
+4. Thymeleaf offers convenient access to the object via the property and with its Errors fields
+th:errors attribute. For example, to display validation errors on the credit card number field,
+you can add a element that uses these error references to the order form template, as <span>
+follows.
+
+Aside from a attribute that can be used to style the error so that it catches the user’s class
+attention, the element uses a attribute to decide whether or not to display the <span> th:if
+<span> fields hasErrors() . The property’s method checks if there are any errors in the
+ccNumber <span> field. If so, the will be rendered.
+
+The attribute references the field and, assuming there are errors for that th:errors ccNumber
+field, it will replace the placeholder content of the element with the validation message.
