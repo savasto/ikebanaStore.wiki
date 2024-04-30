@@ -51,4 +51,17 @@ validation rules.
 
 ![BouquetOrderValidation](https://github.com/savasto/ikebanaStore/assets/95971050/2dedcaf2-7aea-4af0-ae2f-9c1117cfabcf)
 
+***
+
+
+
+3. In both cases, the method will be allowed to process the submitted data if there are no validation
+errors. If there are validation errors, the request will be forwarded to the form view to give the
+user a chance to correct their mistakes.
+
+![BouquetControllerValidation](https://github.com/savasto/ikebanaStore/assets/95971050/13f34463-dd68-4b78-8942-58b1fbac7a74)
+![OrderControllerValidation](https://github.com/savasto/ikebanaStore/assets/95971050/416eb714-869f-40f4-b7eb-596e875f516f)
+
+
+
 
