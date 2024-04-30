@@ -79,3 +79,9 @@ ccNumber <span> field. If so, the will be rendered.
 
 The attribute references the field and, assuming there are errors for that th:errors ccNumber
 field, it will replace the placeholder content of the element with the validation message.
+![orderFormHtmlValidation](https://github.com/savasto/ikebanaStore/assets/95971050/4e0593ca-33d3-4182-95c8-1656471e2d5d)
+![localhostOrdersValidationCheck](https://github.com/savasto/ikebanaStore/assets/95971050/1292ecf1-0606-4601-a2a0-1522e0a8d66b)
+
+
+
+    
