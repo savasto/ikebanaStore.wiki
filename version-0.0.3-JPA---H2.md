@@ -2,6 +2,16 @@ version 0.0.3 JPA + H2
 
 **Project Structure **
 
+**Models.** 
+It contains the entity POJOs (Plain Old Java Object) that represents a table in a relational database which in our case is H2.
+
+**Controllers.** 
+This provides configuration for communication of the API with the outside world. All kinds of request mappings such as GET, PUT, POST, DELETE can be configured in the controllers and are used to make api endpoints for the outside world.
+
+**Repositories.** This are usually interfaces which extend other classes, which provide some basic methods to work with the CRUD operations and other complicated tasks.
+
+**Services.** These are the actual classes which get get called by the controllers and which in turn call the functions of the repositories to interact with the database. Thus services act as a bridge between the database or the repositories and the controllers or the world outside the API.
+
 ![ProjectStructure](https://github.com/savasto/ikebanaStore/assets/95971050/3471b0e2-1a11-487c-8103-147d1d5de738)
 
 
