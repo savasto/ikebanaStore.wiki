@@ -1,5 +1,37 @@
 version 0.0.3 JPA + H2
 
+1. **JPA** **Persisting data with Spring Data JPA**
+
+![jpaDependencyPom](https://github.com/savasto/ikebanaStore/assets/95971050/2d2d243a-24ab-4e43-b1ce-ae907e33107d)
+
+2. Annotating the domain as entities
+
+In addition to the JPA-specific annotations, you’ll also note that you’ve added a
+@NoArgsConstructor annotation at the class level. JPA requires that entities have a
+no-arguments constructor, so Lombok’s does that for you. You don’t @NoArgsConstructor
+want to be able to use it, though, so you make it by setting the access attribute to private
+AccessLevel.PRIVATE final . And because there are properties that must be set, you also set
+the attribute to , which results in the Lombok-generated constructor setting them to a force true
+default value of , , or , depending on the property type.
+
+**Product Entity**
+
+![EntityProduct](https://github.com/savasto/ikebanaStore/assets/95971050/49a6cb75-4084-4fb0-8be7-9e41ebe1e389)
+
+**Bouquet Entity**
+
+To declare the relationship between a Bouquet and its associated Product list, you annotate products
+ with @ManyToMany. A Bouquet can have many Products objects, and an Product can be a part of many Bouquets.
+![BouquetEntityJpaAnnotations](https://github.com/savasto/ikebanaStore/assets/95971050/64a07f8b-e705-4e68-9d75-4780249205f0)
+
+**BouquetOrder Entity**
+
+![BouquetOrderEntityJpaAnnotation](https://github.com/savasto/ikebanaStore/assets/95971050/5457867f-3a8e-4e86-8176-fb86129b9be7)
+
+
+
+
+**H2**
 1. When persisting objects to a database, it’s generally a good idea to have one field that uniquely
 identifies the object.
 
