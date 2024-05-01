@@ -29,6 +29,16 @@ To declare the relationship between a Bouquet and its associated Product list, y
 ![BouquetOrderEntityJpaAnnotation](https://github.com/savasto/ikebanaStore/assets/95971050/5457867f-3a8e-4e86-8176-fb86129b9be7)
 
 
+***
+
+**Product Repository**
+
+![ProductRepository](https://github.com/savasto/ikebanaStore/assets/95971050/96cc3a08-e4b6-482d-a0a5-4af11e9aee9e)
+
+**Order Repository**
+
+![OrderRepository](https://github.com/savasto/ikebanaStore/assets/95971050/fd1bf310-da10-4ab0-97e4-5705d9c97b10)
+
 
 
 **H2**
