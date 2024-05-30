@@ -5,3 +5,28 @@ H2 embedded, Order and Customer BD populated
 
 NB! //The word "order" is a reserved keyword in SQL, and using it as a table name requires special handling.
 // Specifically, you need to enclose the table name in quotes or backticks, depending on the database you're using.
+
+Customer, Order, OrderItem, Product H2 populated.
+
+Code - 
+Table Customer
+
+![H2Customer](https://github.com/savasto/ikebanaStore/assets/95971050/938cc061-ce32-4e1d-90c2-d8aad0aa0d97)
+
+Table Order
+
+![H2Order](https://github.com/savasto/ikebanaStore/assets/95971050/0c476280-85b9-4537-b3ba-dc5185997af0)
+
+Table OrderItem
+
+![H2OrderItem](https://github.com/savasto/ikebanaStore/assets/95971050/08b41017-03d5-4d58-9e6f-60812382a838)
+
+Table Product
+
+![H2Product](https://github.com/savasto/ikebanaStore/assets/95971050/487031d4-4688-4383-9eb9-3b163ca96f55)
+
+
+
+
+
+
