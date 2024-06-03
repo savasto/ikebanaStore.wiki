@@ -8,6 +8,8 @@ NB! //The word "order" is a reserved keyword in SQL, and using it as a table nam
 
 Customer, Order, OrderItem, Product H2 populated.
 
+
+
 Code - 
 Table Customer
 
