@@ -14,8 +14,8 @@ Table Customer
 ![H2Customer](https://github.com/savasto/ikebanaStore/assets/95971050/938cc061-ce32-4e1d-90c2-d8aad0aa0d97)
 
 Table Order
+![H2OrderPopulated](https://github.com/savasto/ikebanaStore/assets/95971050/a2a16403-7a6d-45ec-b4b6-b12c8ce730e0)
 
-![H2Order](https://github.com/savasto/ikebanaStore/assets/95971050/0c476280-85b9-4537-b3ba-dc5185997af0)
 
 Table OrderItem
 
