@@ -7,7 +7,7 @@ NB! //The word "order" is a reserved keyword in SQL, and using it as a table nam
 // Specifically, you need to enclose the table name in quotes or backticks, depending on the database you're using.
 
 Customer, Order, OrderItem, Product H2 populated.
-
+[version 0.0.3.2](https://github.com/savasto/ikebanaStore/tree/fb6e422281b4cb93e135a829f4391fabd76eb71a)
 
 
 
